@@ -1,0 +1,6 @@
+target/
+.idea/
+*.iml
+.DS_Store
+src/main/java/cl/duoc/tallermecanico/controller/
+src/main/java/cl/duoc/tallermecanico/dao/
